@@ -1,0 +1,8 @@
+{
+  "name": "Remix TFT Sandbox Lab",
+  "description": "Simulate TFT set 19 matches, customize champion star levels, and freely test team compositions on a hexagonal grid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">TFT Board 19</string>
+    <string name="title_set_19">TFT SET 19</string>
+    <string name="subtitle_board_simulator">Giả lập bàn cờ chiến thuật</string>
+    <string name="zone_enemy_label">ĐỐI THỦ • 4×7 (28 ô)</string>
+    <string name="zone_player_label">BẠN • 4×7 (28 ô)</string>
+    <string name="bench_label">HÀNG DỰ BỊ • 9 Ô</string>
+    <string name="action_sample_comp">Đội hình mẫu</string>
+    <string name="action_clear_menu">Dọn bàn cờ</string>
+    <string name="action_clear_player">Xóa quân Bạn</string>
+    <string name="action_clear_enemy">Xóa quân Đối thủ</string>
+    <string name="action_clear_bench">Xóa hàng dự bị</string>
+    <string name="action_clear_all">Xóa toàn bộ</string>
+    <string name="action_board_specs">Thông số bàn cờ</string>
+    <string name="action_swap">Đổi chỗ</string>
+    <string name="action_remove">Gỡ</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_expand_roster">Mở rộng</string>
+    <string name="filter_all_costs">Tất cả</string>
+    <string name="search_champion_hint">Tìm tướng hoặc tộc/hệ…</string>
+    <string name="default_star_label">Sao đặt:</string>
+    <string name="hint_tap_hex">Chạm ô trống để đặt hoặc chọn tướng bên dưới</string>
+    <string name="hint_move_unit">Chạm ô trống để di chuyển hoặc chọn cấp sao</string>
+    <string name="hint_swap_unit">Chạm một tướng khác trên sân/dự bị để đổi chỗ</string>
+    <string name="cd_board_specs">Xem thông số bàn cờ</string>
+    <string name="cd_sample_comp">Tải đội hình mẫu</string>
+    <string name="cd_clear_menu">Mở menu xóa bàn cờ</string>
+    <string name="cd_remove_unit">Gỡ tướng khỏi ô</string>
+    <string name="cd_swap_unit">Đổi vị trí với tướng khác</string>
+    <string name="cd_cancel_selection">Hủy chọn</string>
+    <string name="cd_clear_search">Xóa từ khóa tìm kiếm</string>
+</resources>
